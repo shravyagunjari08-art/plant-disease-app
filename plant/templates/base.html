@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Leaf check{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="site">
+    <a class="brand" href="{{ url_for('index') }}">Leaf check</a>
+  </header>
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+  <footer class="about">
+    <p><strong>What this is for.</strong> This student project suggests likely diseases from a photo of a single leaf, for these crops only: {{ crops | join(", ") }}. It is not a diagnosis. It was trained mostly on lab photos, so it can be wrong on real field photos, and it knows nothing about other crops or diseases. Check with an agricultural adviser before treating a crop.</p>
+  </footer>
+</body>
+</html>

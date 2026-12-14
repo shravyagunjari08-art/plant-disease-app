@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block title %}Result · Leaf check{% endblock %}
+{% block content %}
+<h1>Result</h1>
+<div class="result">
+  <div class="photo">
+    <img class="leaf" src="{{ image }}" alt="The uploaded leaf photo">
+    {% if result.heatmap %}
+    <img class="leaf" src="{{ result.heatmap }}" alt="Heatmap of where the model looked">
+    <p class="hint">Bottom: brighter red and yellow areas influenced the answer most.</p>
+    {% else %}
+    <p class="hint">No clear focus area could be shown for this photo.</p>
+    {% endif %}
+  </div>
+  <div class="answers">
+    {% set best = result.top[0] %}
+    <p class="best-label">Most likely{% if result.crop %} ({{ result.crop }} only){% endif %}</p>
+    <p class="best">{{ best.name }}</p>
+    <p class="confidence">Confidence: <strong>{{ "%.1f" | format(best.probability * 100) }}%</strong></p>
+
+    {% if not result.confident %}
+    <div class="warning" role="status">
+      The model isn't confident about this photo (below {{ "%.0f" | format(result.threshold * 100) }}%). Try a closer photo of a single leaf in good light, or ask an expert.
+    </div>
+    {% endif %}
+
+    {% if result.quality %}
+    <div class="warning" role="status">Photo check: {{ result.quality | join(" ") }}</div>
+    {% endif %}
+
+    <div class="details">
+      <h2>About this result</h2>
+      <dl>
+        <dt>Cause</dt><dd>{{ result.info.type }}</dd>
+        <dt>About</dt><dd>{{ result.info.about }}</dd>
+        <dt>Signs</dt><dd>{{ result.info.signs }}</dd>
+        <dt>What to do</dt><dd>{{ result.info.what_to_do }}</dd>
+        {% if result.info.spreads_to %}<dt>Can spread to</dt><dd>{{ result.info.spreads_to }}</dd>{% endif %}
+      </dl>
+    </div>
+
+    <div class="treatment">
+      <h2>Treatment options</h2>
+      {% if not result.show_treatment %}
+      <p class="warning">The model isn't confident enough to suggest treatments. Retake the photo or ask an agricultural adviser to confirm what it is first.</p>
+      {% else %}
+      {% for title, key in [("First steps (no chemicals)", "cultural"), ("Organic options", "organic"), ("Other treatment types", "chemical")] %}
+      {% if result.info[key] %}<h3>{{ title }}</h3><ul>{% for item in result.info[key] %}<li>{{ item }}</li>{% endfor %}</ul>{% endif %}
+      {% endfor %}
+      <p class="caution"><strong>Before using any product:</strong> confirm the diagnosis with an adviser, check the product is approved in your country, and follow the label for dose, timing and safety.</p>
+      {% endif %}
+    </div>
+
+    <h2>Top 3</h2>
+    <ol class="top">
+      {% for item in result.top %}
+      <li>
+        <span class="name">{{ item.name }}</span>
+        <span class="pct">{{ "%.1f" | format(item.probability * 100) }}%</span>
+        <span class="bar"><span style="width: {{ '%.1f' | format(item.probability * 100) }}%"></span></span>
+      </li>
+      {% endfor %}
+    </ol>
+    <p class="timing">Prediction took {{ "%.0f" | format(elapsed_ms) }} ms on this computer.</p>
+    <a class="again" href="{{ url_for('index') }}">Check another leaf</a>
+  </div>
+</div>
+{% endblock %}

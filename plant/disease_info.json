@@ -1,0 +1,481 @@
+{
+ "_healthy": {
+  "type": "Healthy",
+  "about": "No signs of disease were found on this leaf.",
+  "signs": "Even colour, no spots, patches, powder or curling.",
+  "what_to_do": "Keep checking plants regularly, especially in warm, wet weather when many diseases spread.",
+  "urgency": "low",
+  "spreads_to": "",
+  "cultural": [
+   "Water at the base of the plant, not over the leaves.",
+   "Give plants space so air can move between them.",
+   "Check leaves every week, especially in warm, wet weather."
+  ],
+  "organic": [],
+  "chemical": []
+ },
+ "Apple___Apple_scab": {
+  "type": "Fungus (Venturia inaequalis)",
+  "about": "A common apple disease that spreads in cool, wet spring weather.",
+  "signs": "Olive-green to dark, velvety spots on leaves, later on fruit; leaves may yellow and drop.",
+  "what_to_do": "Rake up and remove fallen leaves, prune for good airflow, and consider resistant varieties.",
+  "urgency": "medium",
+  "spreads_to": "Other apple and crab apple trees.",
+  "cultural": [
+   "Rake up and remove fallen leaves in autumn.",
+   "Prune to open up the tree so leaves dry quickly."
+  ],
+  "organic": [
+   "Sulphur-based fungicides, applied before infection periods."
+  ],
+  "chemical": [
+   "Protective fungicides such as captan, or systemic ones such as myclobutanil (check local approval)."
+  ]
+ },
+ "Apple___Black_rot": {
+  "type": "Fungus (Botryosphaeria obtusa)",
+  "about": "Affects leaves, fruit and branches, often entering through damaged wood.",
+  "signs": "Leaf spots with purple edges and light centres ('frog-eye'); rotting fruit.",
+  "what_to_do": "Prune out dead wood and cankers, and remove shrivelled fruit left on the tree.",
+  "urgency": "medium",
+  "spreads_to": "Other apple trees.",
+  "cultural": [
+   "Cut out dead wood and cankers in winter.",
+   "Remove shrivelled fruit left on the tree."
+  ],
+  "organic": [
+   "Copper- or sulphur-based sprays may help limit spread."
+  ],
+  "chemical": [
+   "Protective fungicides such as captan (check local approval)."
+  ]
+ },
+ "Apple___Cedar_apple_rust": {
+  "type": "Fungus (Gymnosporangium juniperi-virginianae)",
+  "about": "Needs both apple trees and nearby junipers (cedars) to complete its life cycle.",
+  "signs": "Bright yellow-orange spots on the upper side of leaves.",
+  "what_to_do": "Remove galls from nearby junipers if possible, and choose resistant apple varieties.",
+  "urgency": "medium",
+  "spreads_to": "Apple trees near junipers (cedars).",
+  "cultural": [
+   "Remove orange galls from nearby juniper trees if possible.",
+   "Plant rust-resistant apple varieties."
+  ],
+  "organic": [],
+  "chemical": [
+   "Systemic fungicides such as myclobutanil, applied in spring (check local approval)."
+  ]
+ },
+ "Cherry_(including_sour)___Powdery_mildew": {
+  "type": "Fungus (Podosphaera clandestina)",
+  "about": "Thrives in warm, humid conditions with poor airflow.",
+  "signs": "White, powdery patches on leaves; leaves may curl.",
+  "what_to_do": "Prune to improve airflow and avoid excess nitrogen fertiliser.",
+  "urgency": "low",
+  "spreads_to": "Other cherry trees.",
+  "cultural": [
+   "Prune to improve airflow.",
+   "Avoid too much nitrogen fertiliser."
+  ],
+  "organic": [
+   "Sulphur, potassium bicarbonate or neem oil sprays."
+  ],
+  "chemical": [
+   "Fungicides labelled for powdery mildew on cherries (check local approval)."
+  ]
+ },
+ "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+  "type": "Fungus (Cercospora zeae-maydis)",
+  "about": "Survives in crop residue and spreads in warm, humid weather.",
+  "signs": "Long, narrow, grey-tan rectangular spots running between the leaf veins.",
+  "what_to_do": "Rotate crops, manage residue, and use resistant hybrids.",
+  "urgency": "medium",
+  "spreads_to": "Other maize in the field, through crop residue.",
+  "cultural": [
+   "Rotate with a non-maize crop.",
+   "Bury or remove crop residue after harvest.",
+   "Use resistant hybrids next season."
+  ],
+  "organic": [],
+  "chemical": [
+   "Strobilurin or triazole fungicides (e.g. azoxystrobin, propiconazole) if disease is severe (check local approval)."
+  ]
+ },
+ "Corn_(maize)___Common_rust_": {
+  "type": "Fungus (Puccinia sorghi)",
+  "about": "Spores travel long distances on the wind.",
+  "signs": "Small, raised, cinnamon-brown pustules on both sides of the leaf.",
+  "what_to_do": "Plant resistant hybrids; serious outbreaks are less common in well-managed crops.",
+  "urgency": "low",
+  "spreads_to": "Other maize; spores travel on the wind.",
+  "cultural": [
+   "Use resistant hybrids.",
+   "Usually only needs treatment in severe outbreaks on susceptible crops."
+  ],
+  "organic": [],
+  "chemical": [
+   "Strobilurin or triazole fungicides if severe (check local approval)."
+  ]
+ },
+ "Corn_(maize)___Northern_Leaf_Blight": {
+  "type": "Fungus (Exserohilum turcicum)",
+  "about": "Favoured by moderate temperatures and long periods of leaf wetness.",
+  "signs": "Long, cigar-shaped, grey-green to tan lesions.",
+  "what_to_do": "Rotate crops, manage residue, and use resistant hybrids.",
+  "urgency": "medium",
+  "spreads_to": "Other maize, through crop residue.",
+  "cultural": [
+   "Rotate crops and manage residue.",
+   "Use resistant hybrids."
+  ],
+  "organic": [],
+  "chemical": [
+   "Strobilurin or triazole fungicides if severe (check local approval)."
+  ]
+ },
+ "Grape___Black_rot": {
+  "type": "Fungus (Guignardia bidwellii)",
+  "about": "Can destroy much of a grape crop in warm, wet seasons.",
+  "signs": "Round, tan-brown leaf spots with dark borders and tiny black dots; berries shrivel and blacken.",
+  "what_to_do": "Remove shrivelled berries and infected material, prune for airflow.",
+  "urgency": "medium",
+  "spreads_to": "Other grape vines.",
+  "cultural": [
+   "Remove shrivelled berries and infected leaves.",
+   "Prune for good airflow."
+  ],
+  "organic": [
+   "Copper- or sulphur-based sprays (limited effect)."
+  ],
+  "chemical": [
+   "Protective fungicides such as captan, or systemic ones such as myclobutanil (check local approval)."
+  ]
+ },
+ "Grape___Esca_(Black_Measles)": {
+  "type": "Fungal trunk disease (several fungi)",
+  "about": "A long-term disease of the vine's wood.",
+  "signs": "'Tiger-stripe' pattern of yellow or red between leaf veins; spotted berries.",
+  "what_to_do": "Cut out infected wood and protect large pruning wounds; ask an adviser for the vineyard.",
+  "urgency": "medium",
+  "spreads_to": "Other vines, through pruning wounds.",
+  "cultural": [
+   "Cut out infected wood well below the damage.",
+   "Prune in dry weather and seal large pruning wounds."
+  ],
+  "organic": [],
+  "chemical": [
+   "There is no effective spray cure; ask a vineyard adviser about wound protectants."
+  ]
+ },
+ "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+  "type": "Fungus (Pseudocercospora vitis)",
+  "about": "Usually appears later in the season.",
+  "signs": "Dark brown, irregular spots that can merge; leaves may drop early.",
+  "what_to_do": "Remove infected leaves and improve airflow in the canopy.",
+  "urgency": "low",
+  "spreads_to": "Other grape vines.",
+  "cultural": [
+   "Remove infected leaves.",
+   "Improve airflow in the canopy."
+  ],
+  "organic": [
+   "Copper-based sprays."
+  ],
+  "chemical": [
+   "Fungicides labelled for grape leaf spots (check local approval)."
+  ]
+ },
+ "Orange___Haunglongbing_(Citrus_greening)": {
+  "type": "Bacterium (Candidatus Liberibacter), spread by psyllid insects",
+  "about": "A very serious citrus disease with no cure.",
+  "signs": "Blotchy, uneven yellowing that differs on each side of the leaf; small, lopsided, bitter fruit.",
+  "what_to_do": "Report suspected cases to your local plant health authority and follow their guidance.",
+  "urgency": "high",
+  "spreads_to": "All citrus trees, carried by psyllid insects.",
+  "cultural": [
+   "Report it to your local plant health authority. In many countries this is required.",
+   "Do not move plants or cuttings from the area."
+  ],
+  "organic": [],
+  "chemical": [
+   "There is no cure. Authorities may advise insect control and removing infected trees; follow their instructions."
+  ]
+ },
+ "Peach___Bacterial_spot": {
+  "type": "Bacterium (Xanthomonas arboricola pv. pruni)",
+  "about": "Spreads in warm, wet and windy weather.",
+  "signs": "Small, water-soaked spots that turn purple-brown; centres may fall out, leaving holes.",
+  "what_to_do": "Choose resistant varieties and keep trees healthy; ask an adviser about treatments.",
+  "urgency": "medium",
+  "spreads_to": "Other peach, nectarine and plum trees.",
+  "cultural": [
+   "Plant resistant varieties.",
+   "Keep trees healthy and avoid excess nitrogen."
+  ],
+  "organic": [
+   "Copper-based sprays, usually at leaf fall or early season (can damage leaves if overused)."
+  ],
+  "chemical": [
+   "Ask an adviser: options are limited and vary by country."
+  ]
+ },
+ "Pepper,_bell___Bacterial_spot": {
+  "type": "Bacterium (Xanthomonas species)",
+  "about": "Spread by splashing water and infected seed.",
+  "signs": "Small, water-soaked spots that turn brown; leaves may yellow and drop.",
+  "what_to_do": "Use disease-free seed, avoid overhead watering, and rotate crops.",
+  "urgency": "medium",
+  "spreads_to": "Peppers and tomatoes.",
+  "cultural": [
+   "Remove badly infected plants.",
+   "Avoid overhead watering and working with wet plants.",
+   "Use disease-free seed and rotate crops."
+  ],
+  "organic": [
+   "Copper-based sprays can slow the spread."
+  ],
+  "chemical": [
+   "Copper products, sometimes mixed with other protectants (check local approval)."
+  ]
+ },
+ "Potato___Early_blight": {
+  "type": "Fungus (Alternaria solani)",
+  "about": "Usually starts on older, lower leaves.",
+  "signs": "Brown spots with rings like a target, often with a yellow edge.",
+  "what_to_do": "Rotate crops, remove plant debris, and keep plants well fed.",
+  "urgency": "medium",
+  "spreads_to": "Potatoes and tomatoes.",
+  "cultural": [
+   "Remove infected lower leaves.",
+   "Rotate crops and remove plant debris.",
+   "Keep plants well fed and watered."
+  ],
+  "organic": [
+   "Copper-based sprays."
+  ],
+  "chemical": [
+   "Protective fungicides such as chlorothalonil or mancozeb, or azoxystrobin (check local approval; some are not approved in the EU)."
+  ]
+ },
+ "Potato___Late_blight": {
+  "type": "Water mould (Phytophthora infestans)",
+  "about": "Spreads very fast in cool, wet weather; the cause of the Irish potato famine.",
+  "signs": "Dark, water-soaked patches; white fuzzy growth under the leaf in damp conditions.",
+  "what_to_do": "Act quickly: remove infected plants and seek advice from an agricultural adviser.",
+  "urgency": "high",
+  "spreads_to": "Potatoes and tomatoes. It spreads very fast.",
+  "cultural": [
+   "Remove and bag infected plants straight away; do not compost them.",
+   "Do not leave infected potatoes in the ground or on heaps.",
+   "Contact an agricultural adviser today."
+  ],
+  "organic": [
+   "Copper-based sprays, as a protectant before infection."
+  ],
+  "chemical": [
+   "Specialist blight fungicides, used as a protective programme (check local approval)."
+  ]
+ },
+ "Squash___Powdery_mildew": {
+  "type": "Fungus (e.g. Podosphaera xanthii)",
+  "about": "Very common on squash and courgettes, especially late in the season.",
+  "signs": "White, powdery spots that spread across the leaf.",
+  "what_to_do": "Space plants for airflow and choose resistant varieties.",
+  "urgency": "low",
+  "spreads_to": "Squash, courgettes, cucumbers and melons.",
+  "cultural": [
+   "Remove the worst-affected leaves.",
+   "Space plants for airflow; water the soil, not the leaves."
+  ],
+  "organic": [
+   "Sulphur, potassium bicarbonate or neem oil sprays."
+  ],
+  "chemical": [
+   "Fungicides labelled for powdery mildew on cucurbits (check local approval)."
+  ]
+ },
+ "Strawberry___Leaf_scorch": {
+  "type": "Fungus (Diplocarpon earlianum)",
+  "about": "Spreads by splashing water.",
+  "signs": "Many small purple spots that merge, so the leaf looks scorched.",
+  "what_to_do": "Remove old infected leaves and avoid overhead watering.",
+  "urgency": "low",
+  "spreads_to": "Other strawberry plants.",
+  "cultural": [
+   "Remove old infected leaves after harvest.",
+   "Avoid overhead watering; replant with healthy stock."
+  ],
+  "organic": [
+   "Copper-based sprays (limited effect)."
+  ],
+  "chemical": [
+   "Fungicides labelled for strawberry leaf spots (check local approval)."
+  ]
+ },
+ "Tomato___Bacterial_spot": {
+  "type": "Bacterium (Xanthomonas species)",
+  "about": "Spread by splashing water and infected seed.",
+  "signs": "Small, dark, water-soaked spots on leaves and fruit.",
+  "what_to_do": "Use disease-free seed, avoid overhead watering, and rotate crops.",
+  "urgency": "medium",
+  "spreads_to": "Tomatoes and peppers.",
+  "cultural": [
+   "Remove badly infected plants.",
+   "Avoid overhead watering and handling wet plants.",
+   "Use disease-free seed and rotate crops."
+  ],
+  "organic": [
+   "Copper-based sprays can slow the spread."
+  ],
+  "chemical": [
+   "Copper products, sometimes mixed with other protectants (check local approval)."
+  ]
+ },
+ "Tomato___Early_blight": {
+  "type": "Fungus (Alternaria species)",
+  "about": "Usually starts on older, lower leaves.",
+  "signs": "Brown spots with rings like a target; lower leaves yellow and fall.",
+  "what_to_do": "Remove infected lower leaves, mulch the soil, and rotate crops.",
+  "urgency": "medium",
+  "spreads_to": "Tomatoes and potatoes.",
+  "cultural": [
+   "Remove infected lower leaves.",
+   "Mulch the soil so spores don't splash up.",
+   "Rotate crops."
+  ],
+  "organic": [
+   "Copper-based sprays."
+  ],
+  "chemical": [
+   "Protective fungicides such as chlorothalonil or mancozeb (check local approval; some are not approved in the EU)."
+  ]
+ },
+ "Tomato___Late_blight": {
+  "type": "Water mould (Phytophthora infestans)",
+  "about": "Spreads very fast in cool, wet weather.",
+  "signs": "Large, dark, greasy-looking patches on leaves and stems.",
+  "what_to_do": "Act quickly: remove infected plants and seek advice from an agricultural adviser.",
+  "urgency": "high",
+  "spreads_to": "Tomatoes and potatoes. It spreads very fast.",
+  "cultural": [
+   "Remove and bag infected plants straight away; do not compost them.",
+   "Contact an agricultural adviser today."
+  ],
+  "organic": [
+   "Copper-based sprays, as a protectant before infection."
+  ],
+  "chemical": [
+   "Specialist blight fungicides, used as a protective programme (check local approval)."
+  ]
+ },
+ "Tomato___Leaf_Mold": {
+  "type": "Fungus (Passalora fulva)",
+  "about": "Common in humid greenhouses.",
+  "signs": "Pale yellow patches on top of the leaf, olive-green mould underneath.",
+  "what_to_do": "Improve ventilation and lower humidity; avoid wetting the leaves.",
+  "urgency": "medium",
+  "spreads_to": "Other tomatoes, mainly in greenhouses.",
+  "cultural": [
+   "Improve ventilation and lower humidity.",
+   "Remove infected leaves; water the soil, not the leaves."
+  ],
+  "organic": [
+   "Copper-based sprays."
+  ],
+  "chemical": [
+   "Fungicides labelled for tomato leaf mould (check local approval)."
+  ]
+ },
+ "Tomato___Septoria_leaf_spot": {
+  "type": "Fungus (Septoria lycopersici)",
+  "about": "Starts on lower leaves and moves upward.",
+  "signs": "Many small round spots with grey centres and dark edges.",
+  "what_to_do": "Remove infected lower leaves and avoid splashing water.",
+  "urgency": "medium",
+  "spreads_to": "Other tomatoes.",
+  "cultural": [
+   "Remove infected lower leaves.",
+   "Mulch and avoid splashing water.",
+   "Rotate crops."
+  ],
+  "organic": [
+   "Copper-based sprays."
+  ],
+  "chemical": [
+   "Protective fungicides labelled for septoria on tomatoes (check local approval)."
+  ]
+ },
+ "Tomato___Spider_mites Two-spotted_spider_mite": {
+  "type": "Pest (Tetranychus urticae), not a disease",
+  "about": "Tiny mites that are worse in hot, dry weather.",
+  "signs": "Fine yellow speckling on leaves; fine webbing in bad cases.",
+  "what_to_do": "Spray leaves with water, encourage natural predators, and avoid dusty, dry conditions.",
+  "urgency": "medium",
+  "spreads_to": "Many crops; mites move between plants.",
+  "cultural": [
+   "Spray leaves, especially undersides, with water.",
+   "Keep plants watered; mites like hot, dry conditions.",
+   "Encourage natural predators such as predatory mites."
+  ],
+  "organic": [
+   "Insecticidal soap, horticultural oil or neem oil."
+  ],
+  "chemical": [
+   "Products labelled as miticides; avoid broad insecticides that kill natural predators (check local approval)."
+  ]
+ },
+ "Tomato___Target_Spot": {
+  "type": "Fungus (Corynespora cassiicola)",
+  "about": "Favoured by warm, humid weather.",
+  "signs": "Brown spots with rings, which can merge into larger patches.",
+  "what_to_do": "Improve airflow and remove plant debris.",
+  "urgency": "medium",
+  "spreads_to": "Tomatoes and some other crops.",
+  "cultural": [
+   "Improve airflow and remove plant debris.",
+   "Avoid wetting the leaves."
+  ],
+  "organic": [
+   "Copper-based sprays."
+  ],
+  "chemical": [
+   "Fungicides labelled for target spot on tomatoes (check local approval)."
+  ]
+ },
+ "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+  "type": "Virus, spread by whiteflies",
+  "about": "There is no cure once a plant is infected.",
+  "signs": "Leaves curl upward with yellow edges; plants are stunted.",
+  "what_to_do": "Remove infected plants, control whiteflies, and use resistant varieties.",
+  "urgency": "high",
+  "spreads_to": "Tomatoes, carried by whiteflies.",
+  "cultural": [
+   "Remove and bag infected plants; there is no cure.",
+   "Use yellow sticky traps and insect-proof netting for whiteflies.",
+   "Plant resistant varieties next time."
+  ],
+  "organic": [
+   "Insecticidal soap or neem oil to reduce whiteflies (not a cure for the virus)."
+  ],
+  "chemical": [
+   "Insecticides for whiteflies, if advised (check local approval)."
+  ]
+ },
+ "Tomato___Tomato_mosaic_virus": {
+  "type": "Virus",
+  "about": "Spreads easily on hands and tools.",
+  "signs": "Light and dark green mottled 'mosaic' pattern; distorted leaves.",
+  "what_to_do": "Remove infected plants and wash hands and tools after handling them.",
+  "urgency": "medium",
+  "spreads_to": "Tomatoes, peppers; spreads on hands and tools.",
+  "cultural": [
+   "Remove infected plants; there is no cure.",
+   "Wash hands and disinfect tools after handling them.",
+   "Use resistant varieties and clean seed."
+  ],
+  "organic": [],
+  "chemical": [
+   "No spray can cure a virus."
+  ]
+ }
+}
